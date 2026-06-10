@@ -1,0 +1,7 @@
+name = "Baryon"
+version = "0.1.0"
+defaultTargets = ["baryon"]
+
+[[lean_exe]]
+name = "baryon"
+root = "Main"
